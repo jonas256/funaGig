@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Create your Business Account - FunaGig</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo"></div> FunaGig
+        </div>
+        <div class="nav-actions">
+            <a class="btn ghost" href="index.html">Home</a>
+            <a class="btn" href="business-login.html">Sign in</a>
+        </div>
+    </header>
+
+    <main class="container" style="max-width:1100px;">
+        <div class="grid-2" style="align-items: center;">
+            <form class="card">
+                <h1 class="h1" style="font-size:32px;">Create your Business Account</h1>
+                <p class="subtle mb-10">Connect with talented students for your next project.</p>
+                <div class="field"><label class="label">Company Name</label><input class="input"
+                        placeholder="Your Company Inc." /></div>
+                <div class="field"><label class="label">Contact Person</label><input class="input"
+                        placeholder="Doreen Miracle" /></div>
+                <div class="field"><label class="label">Business Email</label><input type="email" class="input"
+                        placeholder="you@company.com" /></div>
+                <div class="field"><label class="label">Industry</label>
+                    <select class="select">
+                        <option>Select your industry</option>
+                        <option>Technology</option>
+                        <option>Retail</option>
+                        <option>Finance</option>
+                    </select>
+                </div>
+                <div class="field"><label class="label">Password</label><input type="password" class="input"
+                        placeholder="••••••••" /></div>
+                <label class="label"><input type="checkbox" /> I agree to the Terms of Service.</label>
+                <div class="mt-20"><button type="button" class="btn"
+                        onclick="location.href='business-profile.html'">Sign Up</button></div>
+                <p class="subtle mt-20">Already have an account? <a href="login.html">Sign in</a></p>
+            </form>
+            <div class="section"
+                style="min-height:520px; display:grid; place-content:center; text-align:center; background:#e6f2ff;">
+                <h3>Unlock a World of Talent</h3>
+                <p class="subtle">Post gigs, manage applications, and hire the best student talent — all in one place.
+                </p>
+            </div>
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>

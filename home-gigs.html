@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Browse Gigs - FunaGig</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo"></div> FunaGig
+        </div>
+        <nav class="nav-actions">
+            <a class="btn ghost" href="index.html">Home</a>
+            <a class="btn ghost" href="contact.html">Contact</a>
+            <a class="btn ghost" href="login.html">Login</a>
+            <a class="btn" href="welcome.html">Get Started</a>
+        </nav>
+    </header>
+
+    <main class="container" style="display:grid; grid-template-columns: 260px 1fr; gap:20px;">
+        <aside class="section">
+            <h3 class="h2">Filters</h3>
+            <div class="field"><label class="label">Skill</label><select class="select">
+                    <option>Select Skill</option>
+                </select></div>
+            <div class="field"><label class="label">Compensation</label><select class="select">
+                    <option>Any</option>
+                </select></div>
+            <div class="field"><label class="label">Deadline</label><input class="input" placeholder="mm/dd/yyyy" />
+            </div>
+            <div class="field"><label class="label">Location</label><select class="select">
+                    <option>On-Campus</option>
+                    <option>Remote</option>
+                </select></div>
+            <div class="field"><label class="label">Type of Work</label><select class="select">
+                    <option>One-time project</option>
+                </select></div>
+            <button class="btn" style="width:100%;">Apply Filters</button>
+        </aside>
+
+        <section class="section" style="display:grid; gap:14px;">
+            <div class="flex items-center justify-between">
+                <h1 class="h1" style="margin:0; font-size:28px;">Find Your Next Gig</h1>
+                <input class="input" style="max-width:280px;" placeholder="Search" />
+            </div>
+
+            <article class="section"
+                style="display:grid; grid-template-columns:160px 1fr auto; gap:16px; align-items:center;">
+                <div style="height:120px; background:#dbeafe; border-radius:12px;"></div>
+                <div>
+                    <div class="subtle">Deadline: 2024-08-15</div>
+                    <h3>Social Media Management for Campus Event</h3>
+                    <p class="subtle">Campus Events Committee is seeking a student to manage social media for an
+                        upcoming event.</p>
+                    <div class="gap-10" style="display:flex; flex-wrap:wrap;">
+                        <span class="pill blue">Social Media</span><span class="pill blue">On-Campus</span>
+                    </div>
+                </div>
+                <div style="display:grid; gap:10px; justify-items:end;">
+                    <button class="btn secondary">Save</button>
+                    <button class="btn">Express Interest</button>
+                </div>
+            </article>
+
+            <article class="section"
+                style="display:grid; grid-template-columns:160px 1fr auto; gap:16px; align-items:center;">
+                <div style="height:120px; background:#f1f5f9; border-radius:12px;"></div>
+                <div>
+                    <div class="subtle">Deadline: 2024-08-20</div>
+                    <h3>Graphic Design for Student Club</h3>
+                    <p class="subtle">The Photography Club needs a graphic designer to create promotional materials.</p>
+                    <div class="gap-10" style="display:flex; flex-wrap:wrap;">
+                        <span class="pill blue">Design</span><span class="pill blue">Remote</span>
+                    </div>
+                </div>
+                <div style="display:grid; gap:10px; justify-items:end;">
+                    <button class="btn secondary">Save</button>
+                    <button class="btn">Express Interest</button>
+                </div>
+            </article>
+
+            <article class="section"
+                style="display:grid; grid-template-columns:160px 1fr auto; gap:16px; align-items:center;">
+                <div style="height:120px; background:#0f172a; border-radius:12px;"></div>
+                <div>
+                    <div class="subtle">Deadline: 2024-08-25</div>
+                    <h3>Tutoring in Mathematics</h3>
+                    <p class="subtle">A student needs a tutor for Calculus II. Flexible hours and competitive pay.</p>
+                    <div class="gap-10" style="display:flex; flex-wrap:wrap;">
+                        <span class="pill blue">Tutoring</span><span class="pill blue">Flexible</span>
+                    </div>
+                </div>
+                <div style="display:grid; gap:10px; justify-items:end;">
+                    <button class="btn secondary">Save</button>
+                    <button class="btn">Express Interest</button>
+                </div>
+            </article>
+
+            <div class="text-right subtle">1 2 3 … 10 »</div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>

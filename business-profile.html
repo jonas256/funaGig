@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Business Profile - FunaGig</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div class="title">FunaGig</div>
+            <nav class="navlist">
+                <a class="navitem active" href="business-profile.html">Profile</a>
+                <a class="navitem" href="post-gig.html">Post Gig</a>
+                <a class="navitem" href="applicants.html">Applicants</a>
+                <a class="navitem" href="index.html">Log out</a>
+            </nav>
+        </aside>
+        <main class="content">
+            <h1 class="h1">Business Profile</h1>
+            <div class="section">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center gap-10">
+                        <div class="cover-img">LOGO</div>
+                        <div>
+                            <div style="font-weight:800; font-size:18px;">Tech Solutions Inc.</div>
+                            <div class="subtle">Software Development Company</div>
+                            <div class="subtle">Established in 2015 | 50–100 employees</div>
+                        </div>
+                    </div>
+                    <button class="btn secondary">Edit Profile</button>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="h2">Business Information</h2>
+                <div class="grid-2">
+                    <div>
+                        <div class="label">Industry</div>
+                        <div>Technology</div>
+                        <div class="label" style="margin-top:12px;">Contact Email</div>
+                        <div>contact@techsolutions.com</div>
+                    </div>
+                    <div>
+                        <div class="label">Location</div>
+                        <div>123 Innovation Drive, Tech City</div>
+                        <div class="label" style="margin-top:12px;">Website</div>
+                        <div><a href="#">www.techsolutions.com</a></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="flex justify-between items-center">
+                    <h2 class="h2">Job Postings</h2>
+                    <a class="btn" href="post-gig.html">Create New Job</a>
+                </div>
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>Job Title</th>
+                            <th>Status</th>
+                            <th>Applicants</th>
+                            <th class="text-right">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Software Engineer Intern</td>
+                            <td><span class="pill green">Open</span></td>
+                            <td>15</td>
+                            <td class="text-right"><a href="applicants.html">View</a></td>
+                        </tr>
+                        <tr>
+                            <td>Marketing Assistant</td>
+                            <td><span class="pill red">Closed</span></td>
+                            <td>22</td>
+                            <td class="text-right"><a href="applicants.html">View</a></td>
+                        </tr>
+                        <tr>
+                            <td>Graphic Designer</td>
+                            <td><span class="pill yellow">In Progress</span></td>
+                            <td>8</td>
+                            <td class="text-right"><a href="applicants.html">View</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Profile - Student - FunaGig</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div class="title" style="display:flex; align-items:center; gap:10px;">
+                <div class="cover-img" style="width:36px;height:36px;">KM</div> Katusiime Moreeen
+            </div>
+            <nav class="navlist">
+                <a class="navitem" href="student-dashboard.html">Home</a>
+                <a class="navitem" href="browse-gigs.html">Gigs</a>
+                <a class="navitem" href="my-applications.html">Applications</a>
+                <a class="navitem active" href="student-profile.html">Profile</a>
+                <a class="navitem" href="index.html">Log out</a>
+            </nav>
+        </aside>
+        <main class="content">
+            <div class="section">
+                <div class="flex items-center gap-10">
+                    <div class="cover-img">KM</div>
+                    <div>
+                        <div style="font-weight:800; font-size:18px;">Katusiime Moreen</div>
+                        <div class="subtle">Student at Mbarara University of Science and Technology</div>
+                        <div class="subtle">Joined in 2024</div>
+                    </div>
+                    <div style="margin-left:auto;"><button class="btn secondary">Change Photo</button></div>
+                </div>
+            </div>
+
+            <div class="grid-2 mt-20">
+                <div class="section">
+                    <h2 class="h2">Personal Information</h2>
+                    <div class="row">
+                        <div class="field" style="margin:0;">
+                            <label class="label">Full Name</label>
+                            <input class="input" value="Katusiime Moreen" />
+                        </div>
+                        <div></div>
+                    </div>
+                    <div class="field"><label class="label">Email</label><input class="input"
+                            value="katusiimemoreen@gmail.com" /></div>
+                    <div class="field"><label class="label">Phone Number</label><input class="input"
+                            value="+256 756 678 890" /></div>
+
+                    <h2 class="h2" style="margin-top:16px;">Academic Information</h2>
+                    <div class="field"><label class="label">University</label><input class="input"
+                            value="Mbarara University of Science and Technology" /></div>
+                    <div class="row">
+                        <div class="field" style="margin:0;"><label class="label">Major</label><input class="input"
+                                value="Computer Science" /></div>
+                        <div class="field" style="margin:0;"><label class="label">Year of Study</label><input
+                                class="input" value="2nd Year" /></div>
+                    </div>
+                </div>
+                <div class="section">
+                    <h2 class="h2">Skills</h2>
+                    <div class="section" style="display:flex; flex-wrap:wrap; gap:8px;">
+                        <span class="pill blue">Web Development</span>
+                        <span class="pill blue">Graphic Design</span>
+                        <span class="pill blue">Data Analysis</span>
+                        <span class="pill blue">Content Writing</span>
+                        <span class="pill blue">Social Media</span>
+                    </div>
+
+                    <h2 class="h2" style="margin-top:16px;">Availability</h2>
+                    <select class="select">
+                        <option>Available Part-Time (10–20 hrs/week)</option>
+                    </select>
+
+                    <h2 class="h2" style="margin-top:16px;">Payment Information</h2>
+                    <input class="input" value="Bank Transfer - **** **** **** 1234" />
+                </div>
+            </div>
+
+            <div class="grid-2 mt-20">
+                <div class="section">
+                    <h2 class="h2">Job Applications</h2>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Gig Title</th>
+                                <th>Status</th>
+                                <th>Applied On</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Web Developer for Campus Club</td>
+                                <td><span class="pill yellow">Pending</span></td>
+                                <td>2024-09-15</td>
+                            </tr>
+                            <tr>
+                                <td>Graphic Designer for Event Poster</td>
+                                <td><span class="pill green">Accepted</span></td>
+                                <td>2024-09-10</td>
+                            </tr>
+                            <tr>
+                                <td>Data Analyst for Research Project</td>
+                                <td><span class="pill red">Rejected</span></td>
+                                <td>2024-09-05</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="section">
+                    <h2 class="h2">Completed Gigs</h2>
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Gig Title</th>
+                                <th>Client</th>
+                                <th>Earnings</th>
+                                <th>Completed On</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Event Poster Design</td>
+                                <td>Campus Events Committee</td>
+                                <td>sh.200,000</td>
+                                <td>2025-06-12</td>
+                            </tr>
+                            <tr>
+                                <td>Website for Student Organization</td>
+                                <td>Student Tech Group</td>
+                                <td>sh.1,500,000</td>
+                                <td>2025-05-20</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="text-right mt-20"><button class="btn">Update Profile</button></div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>

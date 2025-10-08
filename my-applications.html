@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Applications - FunaGig</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo"></div> FunaGig
+        </div>
+        <nav class="nav-actions">
+            <a class="btn ghost" href="student-dashboard.html">Home</a>
+            <a class="btn secondary" href="my-applications.html">My Applications</a>
+            <a class="btn ghost" href="browse-gigs.html">Gigs</a>
+            <a class="btn ghost" href="student-profile.html">Profile</a>
+        </nav>
+    </header>
+
+    <main class="container" style="display:grid; grid-template-columns: 260px 1fr; gap:20px;">
+        <aside class="section">
+            <h3 class="h2">My Applications</h3>
+            <div class="section" style="display:grid; gap:8px;">
+                <div class="flex items-center justify-between"><span>Social Media Manager</span><span
+                        class="pill yellow">Pending</span></div>
+                <div class="flex items-center justify-between"><span>Graphic Designer</span><span
+                        class="pill blue">Viewed</span></div>
+                <div class="flex items-center justify-between"><span>Math Tutor</span><span
+                        class="pill green">Accepted</span></div>
+                <div class="flex items-center justify-between"><span>Event Photographer</span><span
+                        class="pill red">Rejected</span></div>
+                <a href="#">View all applications</a>
+            </div>
+        </aside>
+
+        <section class="section" style="display:grid; gap:14px;">
+            <article class="section"
+                style="display:grid; grid-template-columns:160px 1fr auto; gap:16px; align-items:center;">
+                <div style="height:120px; background:#dbeafe; border-radius:12px;"></div>
+                <div>
+                    <div class="subtle">Deadline: 2025-11-15</div>
+                    <h3>Social Media Management for Campus Event</h3>
+                    <p class="subtle">Looking for a student to manage social media and event promotions.</p>
+                    <div class="gap-10" style="display:flex; flex-wrap:wrap;">
+                        <span class="pill blue">Social Media</span><span class="pill blue">On-Campus</span>
+                    </div>
+                </div>
+                <div><button class="btn">Apply Now</button></div>
+            </article>
+
+            <article class="section"
+                style="display:grid; grid-template-columns:160px 1fr auto; gap:16px; align-items:center;">
+                <div style="height:120px; background:#f1f5f9; border-radius:12px;"></div>
+                <div>
+                    <div class="subtle">Deadline: 2025-10-20</div>
+                    <h3>Graphic Design for Student Club</h3>
+                    <p class="subtle">Create promotional materials for annual exhibition.</p>
+                    <div class="gap-10" style="display:flex; flex-wrap:wrap;">
+                        <span class="pill blue">Design</span><span class="pill blue">Remote</span>
+                    </div>
+                </div>
+                <div><button class="btn">Apply Now</button></div>
+            </article>
+
+            <article class="section"
+                style="display:grid; grid-template-columns:160px 1fr auto; gap:16px; align-items:center;">
+                <div style="height:120px; background:#0f172a; border-radius:12px;"></div>
+                <div>
+                    <div class="subtle">Deadline: 2025-08-30</div>
+                    <h3>Tutoring in Mathematics</h3>
+                    <p class="subtle">Tutor for Calculus II. Flexible hours and competitive pay.</p>
+                    <div class="gap-10" style="display:flex; flex-wrap:wrap;">
+                        <span class="pill blue">Tutoring</span><span class="pill blue">Flexible</span>
+                    </div>
+                </div>
+                <div><button class="btn">Apply Now</button></div>
+            </article>
+
+            <div class="text-right subtle">1 2 3 … 10 »</div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>

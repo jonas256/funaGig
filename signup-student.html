@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Create Your Student Account - FunaGig</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="brand">
+            <div class="logo"></div> FunaGig
+        </div>
+        <nav class="nav-actions">
+            <a class="btn ghost" href="index.html">Home</a>
+            <a class="btn" href="login.html">Log In</a>
+        </nav>
+    </header>
+
+    <main class="auth-wrap">
+        <form class="card card-lg">
+            <h1 class="h1" style="font-size:32px;">Create Your Student Account</h1>
+            <p class="subtle mb-10">Join FunaGig and start finding gigs today.</p>
+
+            <div class="field"><label class="label">Full Name</label><input class="input" placeholder="e.g. Nanjuki Daphine" />
+            </div>
+            <div class="field"><label class="label">Email Address</label><input type="email" class="input"
+                    placeholder="e.g. you@example.com" /></div>
+            <div class="field"><label class="label">Password</label><input type="password" class="input"
+                    placeholder="••••••••" /></div>
+
+            <div class="row">
+                <div class="field"><label class="label">University</label><input class="input"
+                        placeholder="e.g. University of Example" /></div>
+                <div class="field"><label class="label">Major</label><input class="input"
+                        placeholder="e.g. Computer Science" /></div>
+            </div>
+
+            <div class="field"><label class="label"><input type="checkbox" /> I agree to the Terms and
+                    Conditions</label></div>
+            <div class="field"><label class="label"><input type="checkbox" /> I accept the Privacy Policy</label></div>
+
+            <button type="button" class="btn" onclick="location.href='student-dashboard.html'">Sign Up</button>
+        </form>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
